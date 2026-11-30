@@ -81,7 +81,7 @@ pie showData
 
 - [Hyperliquid node](https://github.com/hyperliquid-dex/node) - Official node software published by the hyperliquid-dex organization. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/node?style=flat-square&label=%E2%AD%90)
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - The official Python SDK for the Hyperliquid trading API, documented by Hyperliquid. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyperliquid-python-sdk?style=flat-square&label=%E2%AD%90)
-- [hyperliquid-rust-sdk](https://github.com/hyperliquid-dex/hyperliquid-rust-sdk) - The official Rust SDK for the Hyperliquid trading API, published by hyperliquid-dex. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyperliquid-rust-sdk?style=flat-square&label=%E2%AD%90)
+- [hyperliquid-rust-sdk](https://github.com/hyperliquid-dex/hyperliquid-rust-sdk) - The official Rust SDK for the Hyperliquid trading API, published by hyperliquid-dex. Stale: last push 2025-10-21, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyperliquid-rust-sdk?style=flat-square&label=%E2%AD%90)
 
 ## Community SDKs
 
@@ -89,12 +89,12 @@ pie showData
 
 ## Analytics and data
 
-- [hyperliquid-stats-web](https://github.com/hyperliquid-dex/hyperliquid-stats-web) - An official web UI for exploring Hyperliquid protocol statistics. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyperliquid-stats-web?style=flat-square&label=%E2%AD%90)
+- [hyperliquid-stats-web](https://github.com/hyperliquid-dex/hyperliquid-stats-web) - An official web UI for exploring Hyperliquid protocol statistics. Stale: last push 2024-12-02, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyperliquid-stats-web?style=flat-square&label=%E2%AD%90)
 
 ## HyperEVM tooling
 
-- [block-importer](https://github.com/hyperliquid-dex/block-importer) - Official tooling that imports HyperEVM block data into hl-node. GitHub listed no SPDX licence at the research snapshot; confirm terms before use. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/block-importer?style=flat-square&label=%E2%AD%90)
-- [hyper-evm-sync](https://github.com/hyperliquid-dex/hyper-evm-sync) - Official HyperEVM sync tooling published by hyperliquid-dex. GitHub listed no SPDX licence at the research snapshot; confirm terms before use. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyper-evm-sync?style=flat-square&label=%E2%AD%90)
+- [block-importer](https://github.com/hyperliquid-dex/block-importer) - Official tooling that imports HyperEVM block data into hl-node. GitHub listed no SPDX licence at the research snapshot; confirm terms before use. Stale: last push 2025-04-26, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/block-importer?style=flat-square&label=%E2%AD%90)
+- [hyper-evm-sync](https://github.com/hyperliquid-dex/hyper-evm-sync) - Official HyperEVM sync tooling published by hyperliquid-dex. GitHub listed no SPDX licence at the research snapshot; confirm terms before use. Stale: last push 2025-07-15, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/hyperliquid-dex/hyper-evm-sync?style=flat-square&label=%E2%AD%90)
 
 ## Official references
 
